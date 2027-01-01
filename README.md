@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Profile sync:</strong> <!--AUTO_UPDATE--> 2026-12-31
+  <strong>Profile sync:</strong> <!--AUTO_UPDATE--> 2027-01-01
 </p>
 
 <p align="center">
